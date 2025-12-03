@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Systems - High-Performance Computers</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Font Imports */
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d; /* Dark, tech background */
+            color: #f0f0f0;
+        }
+
+        /* Branding Font */
+        .brand-font {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        /* Product Card Hover Effect (Experiment 16) */
+        .card-glow-effect {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .card-glow-effect:hover {
+            transform: translateY(-5px); /* Lift up slightly */
+            border-color: #007bff; /* Subtle blue border on hover */
+            box-shadow: 0 10px 20px rgba(0, 123, 255, 0.4); /* Blue neon glow */
+        }
+
+        /* Button Active State (Experiment 16) */
+        .btn-active:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- HEADER (Experiment 4) & Responsive Navigation (Experiment 13) -->
+    <header class="bg-gray-900 shadow-xl sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center flex-wrap">
+            <a href="#" class="text-3xl font-bold brand-font text-blue-500 tracking-wider">
+                APEX SYSTEMS
+            </a>
+            
+            <!-- Navigation Links (Experiment 3 & 13) -->
+            <nav class="space-x-4 flex items-center mt-3 sm:mt-0 text-lg">
+                <a href="#featured-builds" class="text-gray-300 hover:text-blue-500 transition duration-300">Pre-Builts</a>
+                <a href="#configurator" class="text-gray-300 hover:text-blue-500 transition duration-300">Custom Build</a>
+                <a href="#contact" class="text-gray-300 hover:text-blue-500 transition duration-300">Support</a>
+                <a href="https://www.pcgamer.com/" target="_blank" class="text-blue-400 hover:text-white transition duration-300 font-medium border-2 border-blue-400 px-3 py-1 rounded-full text-sm">Tech News</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT (Experiment 4) -->
+    <main class="container mx-auto px-4 py-16 flex-grow">
+        
+        <!-- Hero Section -->
+        <section class="text-center mb-16 p-10 rounded-xl shadow-2xl bg-gray-900 border-b-4 border-blue-500">
+            <h1 class="text-5xl md:text-7xl font-black brand-font text-white mb-4">
+                The Future of Performance
+            </h1>
+            <p class="text-xl text-gray-400 max-w-4xl mx-auto mb-6">
+                Engineered for extreme gaming, design, and computational power. Built by experts, powered by you.
+            </p>
+            <a href="#configurator" class="inline-block bg-blue-600 text-white font-bold py-3 px-10 rounded-full hover:bg-blue-700 transition duration-300 shadow-lg btn-active">
+                Start Customizing
+            </a>
+        </section>
+
+        <!-- Featured Products Section (Pre-Built Computers) - Experiment 6 Structured Listing -->
+        <section id="featured-builds" class="mb-16">
+            <h2 class="text-4xl font-bold brand-font text-blue-400 text-center mb-10">
+                Featured Pre-Built Systems
+            </h2>
+            
+            <!-- Product Grid (Responsive Layout - Experiment 14) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Product Card 1: Entry Level -->
+                <div class="bg-gray-800 p-6 rounded-xl card-glow-effect">
+                    <!-- Placeholder Image (Experiment 3) -->
+                    <img src="https://placehold.co/400x250/1e3a8a/ffffff?text=Entry+Level+PC" alt="Entry Level Gaming PC" class="w-full h-48 object-cover rounded-lg mb-4 shadow-md">
+                    <h3 class="text-2xl font-semibold text-white mb-1 brand-font">The Voyager</h3>
+                    <p class="text-blue-400 text-lg font-bold mb-4">$999</p>
+                    <ul class="list-disc list-inside text-gray-400 text-sm mb-4 h-16 overflow-hidden space-y-1">
+                        <li>16GB RAM</li>
+                        <li>512GB NVMe SSD</li>
+                        <li>NVIDIA RTX 3050</li>
+                    </ul>
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg font-bold hover:bg-blue-700 transition duration-200 btn-active">
+                        View Details
+                    </button>
+                </div>
+
+                <!-- Product Card 2: Mid Range -->
+                <div class="bg-gray-800 p-6 rounded-xl card-glow-effect">
+                    <!-- Placeholder Image -->
+                    <img src="https://placehold.co/400x250/1e3a8a/ffffff?text=Mid+Range+PC" alt="Mid Range Gaming PC" class="w-full h-48 object-cover rounded-lg mb-4 shadow-md">
+                    <h3 class="text-2xl font-semibold text-white mb-1 brand-font">The Dominator</h3>
+                    <p class="text-blue-400 text-lg font-bold mb-4">$1,850</p>
+                    <ul class="list-disc list-inside text-gray-400 text-sm mb-4 h-16 overflow-hidden space-y-1">
+                        <li>32GB High-Speed RAM</li>
+                        <li>1TB Gen 4 NVMe</li>
+                        <li>NVIDIA RTX 4070</li>
+                    </ul>
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg font-bold hover:bg-blue-700 transition duration-200 btn-active">
+                        View Details
+                    </button>
+                </div>
+
+                <!-- Product Card 3: Flagship -->
+                <div class="bg-gray-800 p-6 rounded-xl card-glow-effect">
+                    <!-- Placeholder Image -->
+                    <img src="https://placehold.co/400x250/1e3a8a/ffffff?text=Flagship+PC" alt="Flagship Gaming PC" class="w-full h-48 object-cover rounded-lg mb-4 shadow-md">
+                    <h3 class="text-2xl font-semibold text-white mb-1 brand-font">The Pinnacle</h3>
+                    <p class="text-blue-400 text-lg font-bold mb-4">$3,500</p>
+                    <ul class="list-disc list-inside text-gray-400 text-sm mb-4 h-16 overflow-hidden space-y-1">
+                        <li>64GB DDR5 RAM</li>
+                        <li>2TB Gen 5 NVMe + 4TB SSD</li>
+                        <li>NVIDIA RTX 4090</li>
+                    </ul>
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-lg font-bold hover:bg-blue-700 transition duration-200 btn-active">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- PC Configurator Form (Experiment 5) -->
+        <section id="configurator" class="py-16">
+            <div class="max-w-3xl mx-auto bg-gray-900 p-8 rounded-xl shadow-2xl border-t-4 border-blue-500">
+                <h2 class="text-4xl font-bold brand-font text-blue-400 text-center mb-8">
+                    Build Your Custom PC
+                </h2>
+                
+                <form class="space-y-6">
+                    
+                    <!-- Dropdown Selection: Processor (Experiment 5) -->
+                    <div>
+                        <label for="cpu" class="block text-lg font-medium text-gray-300 mb-2">1. Select Processor (CPU)</label>
+                        <select id="cpu" required class="w-full p-3 border border-gray-700 rounded-lg text-gray-900 focus:ring-blue-500 focus:border-blue-500">
+                            <option value="i5">Intel Core i5 (Base)</option>
+                            <option value="i7">Intel Core i7 (Standard)</option>
+                            <option value="i9">Intel Core i9 (Premium)</option>
+                            <option value="ryzen9">AMD Ryzen 9 (Ultimate)</option>
+                        </select>
+                    </div>
+
+                    <!-- Radio Buttons: Memory (RAM) (Experiment 5) -->
+                    <div class="pt-2">
+                        <span class="block text-lg font-medium text-gray-300 mb-2">2. Choose Memory (RAM)</span>
+                        <div class="flex flex-wrap gap-4">
+                            <label class="inline-flex items-center bg-gray-800 p-3 rounded-lg hover:bg-gray-700 transition duration-200">
+                                <input type="radio" name="ram" value="16gb" class="form-radio h-5 w-5 text-blue-600" checked>
+                                <span class="ml-2 text-gray-300">16 GB DDR5</span>
+                            </label>
+                            <label class="inline-flex items-center bg-gray-800 p-3 rounded-lg hover:bg-gray-700 transition duration-200">
+                                <input type="radio" name="ram" value="32gb" class="form-radio h-5 w-5 text-blue-600">
+                                <span class="ml-2 text-gray-300">32 GB DDR5</span>
+                            </label>
+                            <label class="inline-flex items-center bg-gray-800 p-3 rounded-lg hover:bg-gray-700 transition duration-200">
+                                <input type="radio" name="ram" value="64gb" class="form-radio h-5 w-5 text-blue-600">
+                                <span class="ml-2 text-gray-300">64 GB DDR5</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Checkboxes: Storage Options (Experiment 5) -->
+                    <div class="pt-2">
+                        <span class="block text-lg font-medium text-gray-300 mb-2">3. Add Storage (Select all that apply)</span>
+                        <div class="flex flex-col gap-2">
+                            <label class="inline-flex items-center">
+                                <input type="checkbox" name="storage" value="ssd1tb" class="form-checkbox h-5 w-5 text-blue-600 rounded">
+                                <span class="ml-2 text-gray-300">1TB NVMe SSD (Required)</span>
+                            </label>
+                            <label class="inline-flex items-center">
+                                <input type="checkbox" name="storage" value="ssd2tb" class="form-checkbox h-5 w-5 text-blue-600 rounded">
+                                <span class="ml-2 text-gray-300">2TB SATA SSD (+ $150)</span>
+                            </label>
+                            <label class="inline-flex items-center">
+                                <input type="checkbox" name="storage" value="hdd4tb" class="form-checkbox h-5 w-5 text-blue-600 rounded">
+                                <span class="ml-2 text-gray-300">4TB Hard Drive (+ $80)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Text Area: Special Requests (Experiment 5) -->
+                    <div>
+                        <label for="requests" class="block text-lg font-medium text-gray-300 mb-2">4. Special Requests / Notes</label>
+                        <textarea id="requests" rows="3" placeholder="e.g., specific liquid cooling color, custom cable routing..." class="w-full p-3 border border-gray-700 rounded-lg text-gray-900 focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg shadow-xl mt-6 btn-hover-effect">
+                        Estimate Price & Submit Build
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Information List Section (Experiment 2) -->
+        <section id="contact" class="py-16">
+            <h2 class="text-4xl font-bold brand-font text-blue-400 text-center mb-10">
+                Why Build with Apex?
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                
+                <div class="p-6 bg-gray-800 rounded-xl shadow-lg border-t-4 border-blue-500">
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Quality Assurance</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-400">
+                        <li>Every system is stress-tested for 48 hours.</li>
+                        <li>Guaranteed cable management excellence.</li>
+                        <li>Only Tier 1 components are used.</li>
+                    </ul>
+                </div>
+
+                <div class="p-6 bg-gray-800 rounded-xl shadow-lg border-t-4 border-blue-500">
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Support & Warranty</h3>
+                    <ol class="list-decimal list-inside space-y-2 text-gray-400">
+                        <li>2-Year parts and labor warranty.</li>
+                        <li>Free lifetime technical support.</li>
+                        <li>Expedited hardware replacement option.</li>
+                    </ol>
+                </div>
+
+                <div class="p-6 bg-gray-800 rounded-xl shadow-lg border-t-4 border-blue-500">
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Contact & Hours</h3>
+                    <p class="text-gray-400 mb-2">Email: support@apex-systems.com</p>
+                    <p class="text-gray-400 mb-2">Phone: (800) 555-TECH</p>
+                    <p class="text-gray-400">Hours: Mon-Fri, 9am - 5pm EST</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (Experiment 4) -->
+    <footer class="bg-gray-900 mt-12 py-6 border-t border-gray-700">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-500 text-sm">
+                &copy; 2025 Apex Systems. All Rights Reserved. | Designed for High-Performance.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
